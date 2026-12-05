@@ -1,0 +1,20 @@
+{
+  "name": "piccolo_api",
+  "package": "piccolo_api",
+  "version": "1.0.0",
+  "title": "مكتبة piccolo_api — مكتبة e2e للغة APL للغة APL",
+  "description": "مكتبة e2e للغة APL. كلمات عربية للغة APL تلف حزمة e2e.",
+  "entry": "piccolo_api_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "piccolo_api"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "piccolo_api"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-piccolo_api"
+}
